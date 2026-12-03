@@ -13,6 +13,7 @@ const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const outputDirectory = resolve(projectRoot, "dist");
 const optimizedVideo = join(projectRoot, "cloudflare-assets", "Semaine pro.mp4");
 const optimizedMorrocco = join(projectRoot, "cloudflare-assets", "Morrocco.mp4");
+const optimizedConference = join(projectRoot, "cloudflare-assets", "Conference-PMI.mp4");
 const maxAssetSize = 25 * 1024 * 1024;
 const publicExtensions = new Set([
   ".css",
@@ -51,6 +52,7 @@ for (const entry of readdirSync(projectRoot, { withFileTypes: true })) {
     !entry.isFile() ||
     entry.name === "Semaine pro.mp4" ||
     entry.name === "Morrocco.mp4" ||
+    entry.name === "3 Raisons Final.mp4" ||
     !publicExtensions.has(extname(entry.name).toLowerCase())
   ) {
     continue;
@@ -92,6 +94,11 @@ copyPublicFile(
 copyPublicFile(
   optimizedMorrocco,
   join(outputDirectory, "Morrocco.mp4"),
+);
+
+copyPublicFile(
+  optimizedConference,
+  join(outputDirectory, "Conference-PMI.mp4"),
 );
 
 const headersFile = join(projectRoot, "_headers");

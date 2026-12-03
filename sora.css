@@ -439,6 +439,7 @@ div.rounded-2xl.p-6.space-y-3.shadow-md > p:nth-child(5) > span:first-child::bef
 #portfolio article:has(img[alt="Aperçu du projet Don de tickets"]) > div:first-child,
 #portfolio article:has(img[alt="Aperçu du projet Octobre Rose"]) > div:first-child,
 #portfolio article:has(img[alt="Aperçu du projet Vlog Morocco"]) > div:first-child,
+#portfolio article:has(img[alt="Aperçu du projet Conférence PMI"]) > div:first-child,
 #portfolio article:has(img[alt="Aperçu du projet Magazine Coupe du Monde 2026"]) > div:first-child,
 #portfolio article:has(img[alt="Aperçu du projet Modèle de badge RIM ORA"]) > div:first-child {
   background: #0F1B2D !important;
@@ -465,6 +466,12 @@ div.rounded-2xl.p-6.space-y-3.shadow-md > p:nth-child(5) > span:first-child::bef
 #portfolio article:has(img[alt="Aperçu du projet Vlog Morocco"]) img {
   object-fit: contain !important;
   padding: 5px 0;
+  animation: logo-radio-flottant 4s ease-in-out infinite;
+}
+
+#portfolio article:has(img[alt="Aperçu du projet Conférence PMI"]) img {
+  object-fit: contain !important;
+  padding: 5px;
   animation: logo-radio-flottant 4s ease-in-out infinite;
 }
 
@@ -509,6 +516,7 @@ div.rounded-2xl.p-6.space-y-3.shadow-md > p:nth-child(5) > span:first-child::bef
   #portfolio article:has(img[alt="Aperçu du projet Collecte de fonds"]) img,
   #portfolio article:has(img[alt="Aperçu du projet Octobre Rose"]) img,
   #portfolio article:has(img[alt="Aperçu du projet Vlog Morocco"]) img,
+  #portfolio article:has(img[alt="Aperçu du projet Conférence PMI"]) img,
   #portfolio article:has(img[alt="Aperçu du projet Magazine Coupe du Monde 2026"]) img {
     animation: none;
   }
